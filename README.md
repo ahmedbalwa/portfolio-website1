@@ -1,2 +1,2 @@
-# portfolio-website1
-My personal portfolio website1
+# portfolio-website
+My personal portfolio website
